@@ -203,9 +203,9 @@
 
     var foot = h("footer");
     foot.appendChild(document.createTextNode("Plain rendering of the data in this page. Full report: "));
-    foot.appendChild(h("a", { href: "https://github.com/InquilineKea/da-detox-qc#readme" }, ["README"]));
+    foot.appendChild(h("a", { href: "https://github.com/InquilineKea/dopamine-quinone-detox-atlas#readme" }, ["README"]));
     foot.appendChild(document.createTextNode(" \u00b7 "));
-    foot.appendChild(h("a", { href: "https://github.com/InquilineKea/da-detox-qc" }, ["repository"]));
+    foot.appendChild(h("a", { href: "https://github.com/InquilineKea/dopamine-quinone-detox-atlas" }, ["repository"]));
     box.appendChild(foot);
 
     root.appendChild(box);

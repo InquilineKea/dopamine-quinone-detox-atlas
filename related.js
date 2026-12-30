@@ -28,7 +28,7 @@
   ]
 ];
   var INDEX = "https://thealexkchen.github.io/project-index.html";
-  var HERE = "da-detox-qc";
+  var HERE = "dopamine-quinone-detox-atlas";
 
   var CSS =
     ".rel-foot{box-sizing:border-box;max-width:900px;margin:56px auto 0;padding:22px 20px 40px;" +

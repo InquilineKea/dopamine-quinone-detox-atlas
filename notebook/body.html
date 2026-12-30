@@ -247,7 +247,7 @@ function Failures() {
 function Report() {
   const ok = D.species.filter((s) => s.status === "ok").length;
   return (
-    <PageLayout title="Quinone Catchers: what could intercept reactive dopamine products?" subtitle={`Live record of the quantum-chemistry pilot. Regenerated from the result files on ${D.generated}; calculations are still running.`} themeToggle>
+    <PageLayout title="Dopamine Quinone Detoxification Atlas — Quinone Catchers" subtitle={`Live record of the quantum-chemistry pilot. Regenerated from the result files on ${D.generated}; calculations are still running.`} themeToggle>
       <BannerCard>Interim and incomplete. xTB geometries and thermal corrections, two DFT functionals, implicit water. Numbers involving a net proton change, and all xTB barriers, are not reliable enough to rank protectants.</BannerCard>
       <StatsRow>
         <StatCard label="Species verified"><StatCardValue>{ok} / {D.species.length}</StatCardValue></StatCard>
