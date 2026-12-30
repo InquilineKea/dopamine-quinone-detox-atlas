@@ -1,0 +1,21 @@
+name: Migrate the notebook title and URL
+on:
+  push:
+    paths: ['scripts/migrate_notebook_title.py', '.github/workflows/title-migration.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/migrate_notebook_title.py
+      - name: Commit canonical title
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git commit -m "Migrate public title and canonical dopamine atlas URL"
+          git push
