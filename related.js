@@ -1,8 +1,6 @@
-/* Related pages. Generated file: do not edit by hand.
+/* Related work. Canonical site navigation; local chemistry-scale links updated 2026-12-30.
  *
- * Built from related.json by build.py, which lives with that file. To change
- * what this footer says, edit related.json and run the script again; it
- * rewrites related.js in every repository at once.
+ * Keep reciprocal links and search in sync with the shared related-work source when regenerated.
  *
  * The footer is added at the end of the body. On a page that fills the window
  * and does not scroll (a simulator or a game) it shows instead as a small
@@ -12,22 +10,28 @@
   "use strict";
   var LINKS = [
   [
-    "https://inquilinekea.github.io/quinone-atlas/",
-    "Quinone atlas",
-    "The same quinones with their measured rates and potentials, beside these computed ones."
-  ],
-  [
-    "https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/",
-    "One Hydrogen Jump",
-    "One of these hydrogen transfers computed again in a different engine; the two agree to 0.03 kcal/mol."
+    "https://inquilinekea.github.io/dopamine-lab/",
+    "Dopamine Lab · cellular scale",
+    "Explore the reaction–diffusion model’s DAQ, aminochrome, DOPAL and damage proxies. Calculated reaction barriers do not determine neuronal injury rates; independent calibration is required."
   ],
   [
     "https://inquilinekea.github.io/dopamine-redox-chemistry/",
-    "Dopamine Quantum Chemistry",
-    "The wider redox chemistry these interception reactions sit inside."
+    "Dopamine Quantum Chemistry · reaction network",
+    "Inspect sulfur trapping, oxidation fate and matched electronic-structure sensitivity. Product energies are not reaction rates."
+  ],
+  [
+    "https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/",
+    "One Hydrogen Jump · elementary step",
+    "Inspect the chlorogenate-to-semiquinone H-transfer path and its barrier re-check. A pre-formed encounter barrier does not specify a cellular trapping flux."
+  ],
+  [
+    "https://inquilinekea.github.io/quinone-atlas/",
+    "Quinone Atlas · molecular reference",
+    "Compare structures, source-qualified kinetic measurements and redox potentials; keep substrate, pH and assay context explicit."
   ]
 ];
   var INDEX = "https://thealexkchen.github.io/project-index.html";
+  var SEARCH = "https://thealexkchen.github.io/network-search.html";
   var HERE = "dopamine-quinone-detox-atlas";
 
   var CSS =
@@ -52,6 +56,8 @@
     "background:rgba(20,24,28,.78);color:#e8eef4;backdrop-filter:blur(6px);" +
     "border:1px solid rgba(255,255,255,.16);font-size:12.5px}" +
     ".rel-chip button:hover{background:rgba(20,24,28,.92)}" +
+    ".rel-chip a.rel-search{display:inline-block;margin-left:5px;padding:7px 10px;border-radius:999px;background:#172532;color:#ebf7ff;border:1px solid rgba(255,255,255,.4);font-size:12.5px;text-decoration:none}" +
+    ".rel-chip a.rel-search:focus-visible,.rel-chip button:focus-visible,.rel-foot a:focus-visible{outline:2px solid #8be7ff;outline-offset:3px}" +
     ".rel-chip .panel{display:none;margin-bottom:8px;max-width:300px;padding:14px 16px;border-radius:12px;" +
     "background:rgba(20,24,28,.94);color:#e8eef4;border:1px solid rgba(255,255,255,.14);" +
     "backdrop-filter:blur(8px)}" +
@@ -82,6 +88,11 @@
     aa.href = INDEX;
     aa.textContent = "All projects";
     all.appendChild(aa);
+    all.appendChild(document.createTextNode(" · "));
+    var search = document.createElement("a");
+    search.href = SEARCH;
+    search.textContent = "Search all sites";
+    all.appendChild(search);
     var box = document.createElement(listTag);
     box.appendChild(h);
     box.appendChild(ul);
@@ -127,6 +138,11 @@
       });
       chip.appendChild(panel);
       chip.appendChild(btn);
+      var searchChip = document.createElement("a");
+      searchChip.className = "rel-search";
+      searchChip.href = SEARCH;
+      searchChip.textContent = "Search all sites";
+      chip.appendChild(searchChip);
       document.body.appendChild(chip);
     } else {
       var foot = build("footer");
