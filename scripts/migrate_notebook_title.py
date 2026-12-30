@@ -31,5 +31,5 @@ for f in ['index.html','notebook/da-detox-notebook.html']:
     s=(ROOT/f).read_text(encoding='utf-8')
     assert NAME in s and BASE in s
     assert 'inquilinekea.github.io/'+OLD+'/' not in s
-    assert 'Preliminary' in s or 'preliminary' in s
+    assert 'interim' in s.lower() and 'incomplete' in s.lower()
 print('Updated',len(changed),'source files:',changed)
