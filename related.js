@@ -9,6 +9,7 @@
 (function () {
   "use strict";
   var LINKS = [
+  ["https://inquilinekea.github.io/dopamine-quinone-detox-atlas/barrier-reference-lab.html","Where do the barriers start? · new interactive audit","Dopamine quinone cyclization and nucleophile competition — source-qualified interactive sensitivity analysis."],
   [
     "https://inquilinekea.github.io/dopamine-lab/",
     "Dopamine Lab · cellular scale",
