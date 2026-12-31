@@ -11,6 +11,8 @@ not reproduced.
 
 **Status: interim and incomplete.** Everything here was computed on one cloud VM (8 CPU cores, 31 GB RAM, one NVIDIA T4). Numbers are in kcal/mol at 298 K and a 1 M standard state unless stated. Every table can be regenerated from the files in this repository. The interactive lab notebook is served at [https://inquilinekea.github.io/dopamine-quinone-detox-atlas/](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/) (source: `notebook/da-detox-notebook.html`).
 
+**Later follow-up (December 30; separately authored AI-assisted planning, no new calculations):** [Elementary reaction paths and DFT reuse](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html). Includes missing-path inventory, a workload sensitivity calculator, and validation/reuse criteria; not part of the original Devin hackathon results.
+
 Abbreviations: DA dopamine, DAQ dopamine o-quinone, DASQ dopamine semiquinone, AC aminochrome, ACSQ aminochrome semiquinone, LAC leukoaminochrome, DHI 5,6-dihydroxyindole, GSH glutathione, NAC N-acetylcysteine, DHLA dihydrolipoic acid, MeS⁻/MeSH methanethiolate/methanethiol (protein-cysteine model), MeNH₂ methylamine (protein-lysine model).
 
 ## 1. What was asked and what was done
