@@ -1,0 +1,612 @@
+{
+  "title": "Matched actual L-cysteine thiolate C5/C2 dopamine-quinone first-addition seeds",
+  "inputs_only": true,
+  "method": "RDKit ETKDGv3 seed 20261231, MMFF94s isolated topology conformer, rigid graft; no quantum calculations or true TS validation. Archived R/TS/P MeS templates retained exactly for DAQ and anchor S/Cbeta coordinates. Cys orientation chosen through 15-degree torsion scan with all-frame cross-fragment clash penalty. These are generated starting guesses, not verified minima or transition states. Both lanes use the same cysteine conformer (orientation may differ).",
+  "smiles_cysteine": "[NH3+][C@@H](C[S-])C(=O)[O-]",
+  "charge": 0,
+  "multiplicity": 1,
+  "dopamine_microstate": "protonated DAQ primary amine (+1), archived template",
+  "cysteine_microstate": "L-cysteine thiolate with NH3+ and COO- (net -1), prereactive thiolate; not dominant neutral thiol population; pH/solvent must be addressed in subsequent energetics",
+  "formula": "C11H16N2O4S",
+  "electron_count": 144,
+  "atom_order_0based": {
+    "Cys_beta": 0,
+    "S": 1,
+    "DAQ_C5": 2,
+    "DAQ_C2": 8,
+    "DAQ_N": 7,
+    "DAQ_O_C3": 10,
+    "DAQ_O_C4": 12,
+    "Cys_N": 13,
+    "Cys_alpha": 14,
+    "Cys_carboxyl": 15,
+    "Cys_O": 16,
+    "Cys_O2": 17,
+    "Cys_H_indices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "DAQ_H_attached_C5": 24,
+    "DAQ_H_attached_C2": 33
+  },
+  "source_repo": "InquilineKea/dopamine-quinone-detox-atlas",
+  "source_commit": "c12b49c46268057fd10ec2f447d83e3194a6e958",
+  "source_canonicalization": {
+    "C5": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "C2": [
+      0,
+      1,
+      8,
+      7,
+      3,
+      4,
+      5,
+      6,
+      2,
+      11,
+      12,
+      9,
+      10,
+      13,
+      14,
+      15,
+      25,
+      24,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      16
+    ]
+  },
+  "rows": [
+    {
+      "file": "C5-R.xyz",
+      "route": "C5",
+      "role": "R",
+      "variant": 0,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_m/opt.xyz",
+      "source_sha256": "6afce5393e6da3e86753eae0033c8e2caba28180c98f224dbf7ec21a90fbd5b7",
+      "sha256": "97f85ff0c73947f46c9d383f51b8d53f480e462aec1a1f832ebc34662a08e56d",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 120,
+      "cross_clash_penalty": 0.0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.538422210665264,
+          3,
+          11
+        ],
+        "mixed": [
+          2.050867405440598,
+          9,
+          12
+        ],
+        "HH": [
+          2.4595956545009585,
+          12,
+          16
+        ]
+      },
+      "target_S_C_A": 2.9826958969435773,
+      "geometry_status": "unoptimized clash-screened starting guess"
+    },
+    {
+      "file": "C5-TS.xyz",
+      "route": "C5",
+      "role": "TS",
+      "variant": 0,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_TS/opt.xyz",
+      "source_sha256": "53bead8c8c2f14c71a005f443eb3677afd8de4e5904b0eac69ea3824c62bd8e8",
+      "sha256": "67987c6e0ced044e2494e40aaccbd748157c633e3823a4697f0d570f0027ed22",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 120,
+      "cross_clash_penalty": 0.0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.3702644338151493,
+          3,
+          11
+        ],
+        "mixed": [
+          2.0015014300812877,
+          9,
+          12
+        ],
+        "HH": [
+          2.0255702324561593,
+          12,
+          16
+        ]
+      },
+      "target_S_C_A": 2.336953313759952,
+      "geometry_status": "unoptimized clash-screened starting guess"
+    },
+    {
+      "file": "C5-P.xyz",
+      "route": "C5",
+      "role": "P",
+      "variant": 0,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_p/opt.xyz",
+      "source_sha256": "0da1caa7947bf8123d1cc798c9b3ca64a7f6b117fd1695e15b79562c5884a3b1",
+      "sha256": "5cdd0778a318680b15657a1bc82009336725f45a4d77e40759359c3d57393215",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 120,
+      "cross_clash_penalty": 0.0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.6543809072911047,
+          3,
+          11
+        ],
+        "mixed": [
+          2.3526115051117116,
+          12,
+          12
+        ],
+        "HH": [
+          2.5596966249118815,
+          12,
+          16
+        ]
+      },
+      "target_S_C_A": 1.8604401941080444,
+      "geometry_status": "unoptimized clash-screened starting guess"
+    },
+    {
+      "file": "C2-R.xyz",
+      "route": "C2",
+      "role": "R",
+      "variant": 0,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_m/opt.xyz",
+      "source_sha256": "f0b1640431d63f363909faf0a581aae62d336958b304c6aa2b6aa51546f5f405",
+      "sha256": "3cc4e9cb4c7fcea11cc04df919f728be6774bf2f6b535d486acedba587bd2d08",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.4924991264520955,
+          3,
+          9
+        ],
+        "mixed": [
+          2.356485523545897,
+          3,
+          24
+        ],
+        "HH": [
+          2.1647372851152906,
+          12,
+          24
+        ]
+      },
+      "target_S_C_A": 2.789802985849563,
+      "geometry_status": "unoptimized clash-screened starting guess"
+    },
+    {
+      "file": "C2-TS.xyz",
+      "route": "C2",
+      "role": "TS",
+      "variant": 0,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_TS/opt.xyz",
+      "source_sha256": "830cdafb274da130c4b54e8a8e4fdccce2aa526e3bb5bd13b500ab62181c0ee8",
+      "sha256": "6fa8bbcb482ecfda3cfeb5fe0e6a93d38553533a96ec30ed090317334224522b",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.4795190561133964,
+          3,
+          9
+        ],
+        "mixed": [
+          2.277038290354271,
+          3,
+          24
+        ],
+        "HH": [
+          2.102670901505061,
+          12,
+          21
+        ]
+      },
+      "target_S_C_A": 2.3685601821525024,
+      "geometry_status": "unoptimized clash-screened starting guess"
+    },
+    {
+      "file": "C2-P.xyz",
+      "route": "C2",
+      "role": "P",
+      "variant": 0,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_p/opt.xyz",
+      "source_sha256": "dbd31b7d94039bc09d036711be2f3f25148d0db8affbd6090ddcc65d89b070b3",
+      "sha256": "efcb0dca9d75f739c95e2636b2534ef54e18f414e27d11ef4748ebd0480209f4",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.688821496097697,
+          3,
+          9
+        ],
+        "mixed": [
+          2.22477840071522,
+          3,
+          24
+        ],
+        "HH": [
+          1.5662015056654246,
+          8,
+          24
+        ]
+      },
+      "target_S_C_A": 1.8633598509354865,
+      "geometry_status": "unoptimized clash-screened starting guess"
+    },
+    {
+      "file": "C5-R-alt.xyz",
+      "route": "C5",
+      "role": "R",
+      "variant": 1,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_m/opt.xyz",
+      "source_sha256": "6afce5393e6da3e86753eae0033c8e2caba28180c98f224dbf7ec21a90fbd5b7",
+      "sha256": "79e27d89643af915d4a9e505a47559853370b008688a784536d0f3fce9325480",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 180,
+      "cross_clash_penalty": 0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.5384222106652645,
+          1,
+          11
+        ],
+        "mixed": [
+          2.2596217092096307,
+          1,
+          30
+        ],
+        "HH": [
+          3.0254869091452345,
+          22,
+          24
+        ]
+      },
+      "target_S_C_A": 2.9826958969435773,
+      "geometry_status": "unoptimized orientation sensitivity; only run if clash penalty acceptable; distances here are global indices",
+      "rotation_from_primary_degrees": 60
+    },
+    {
+      "file": "C5-TS-alt.xyz",
+      "route": "C5",
+      "role": "TS",
+      "variant": 1,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_TS/opt.xyz",
+      "source_sha256": "53bead8c8c2f14c71a005f443eb3677afd8de4e5904b0eac69ea3824c62bd8e8",
+      "sha256": "8eb34a6dc30e12e3fe6d4c26646983c722d83b557db65907e1a7c8e749ab0d98",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 180,
+      "cross_clash_penalty": 0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.3702644338151493,
+          1,
+          11
+        ],
+        "mixed": [
+          2.4311502641095584,
+          23,
+          12
+        ],
+        "HH": [
+          2.473033894284496,
+          22,
+          24
+        ]
+      },
+      "target_S_C_A": 2.336953313759952,
+      "geometry_status": "unoptimized orientation sensitivity; only run if clash penalty acceptable; distances here are global indices",
+      "rotation_from_primary_degrees": 60
+    },
+    {
+      "file": "C5-P-alt.xyz",
+      "route": "C5",
+      "role": "P",
+      "variant": 1,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_p/opt.xyz",
+      "source_sha256": "0da1caa7947bf8123d1cc798c9b3ca64a7f6b117fd1695e15b79562c5884a3b1",
+      "sha256": "0115dd60fd978953e5cebd039b17c142c71a14b933bc6ba91d226253da36e2a4",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 180,
+      "cross_clash_penalty": 0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.654380907291104,
+          1,
+          11
+        ],
+        "mixed": [
+          2.3948744364697268,
+          23,
+          12
+        ],
+        "HH": [
+          2.7341620521389918,
+          22,
+          24
+        ]
+      },
+      "target_S_C_A": 1.8604401941080444,
+      "geometry_status": "unoptimized orientation sensitivity; only run if clash penalty acceptable; distances here are global indices",
+      "rotation_from_primary_degrees": 60
+    },
+    {
+      "file": "C2-R-alt.xyz",
+      "route": "C2",
+      "role": "R",
+      "variant": 1,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_m/opt.xyz",
+      "source_sha256": "f0b1640431d63f363909faf0a581aae62d336958b304c6aa2b6aa51546f5f405",
+      "sha256": "6bdbaab57741eeff1b5008106fe5c33c223789f488c74c5509d1f86e380415aa",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 225,
+      "cross_clash_penalty": 0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.4924991264520955,
+          1,
+          9
+        ],
+        "mixed": [
+          2.3552423292948848,
+          22,
+          3
+        ],
+        "HH": [
+          2.518387909242009,
+          23,
+          32
+        ]
+      },
+      "target_S_C_A": 2.789802985849563,
+      "geometry_status": "unoptimized orientation sensitivity; only run if clash penalty acceptable; distances here are global indices",
+      "rotation_from_primary_degrees": 60
+    },
+    {
+      "file": "C2-TS-alt.xyz",
+      "route": "C2",
+      "role": "TS",
+      "variant": 1,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_TS/opt.xyz",
+      "source_sha256": "830cdafb274da130c4b54e8a8e4fdccce2aa526e3bb5bd13b500ab62181c0ee8",
+      "sha256": "d8766a46f703363c869f892ee3b1e0a06d2303887ed421965f1747567a2e6fbf",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 225,
+      "cross_clash_penalty": 0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.4795190561133964,
+          1,
+          9
+        ],
+        "mixed": [
+          2.2542431917508026,
+          22,
+          3
+        ],
+        "HH": [
+          2.457643515914486,
+          23,
+          32
+        ]
+      },
+      "target_S_C_A": 2.3685601821525024,
+      "geometry_status": "unoptimized orientation sensitivity; only run if clash penalty acceptable; distances here are global indices",
+      "rotation_from_primary_degrees": 60
+    },
+    {
+      "file": "C2-P-alt.xyz",
+      "route": "C2",
+      "role": "P",
+      "variant": 1,
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_p/opt.xyz",
+      "source_sha256": "dbd31b7d94039bc09d036711be2f3f25148d0db8affbd6090ddcc65d89b070b3",
+      "sha256": "48aefe20b747d6d795072e170f864f2f305253137ef74e0e60737b6efcd274db",
+      "charge": 0,
+      "multiplicity": 1,
+      "natoms": 34,
+      "cys_conformer_id": 2,
+      "cys_mmff94s_energy": -7.422342906737423,
+      "phi_degrees": 225,
+      "cross_clash_penalty": 0,
+      "min_cross_fragment_distances_A_nonreactive": {
+        "heavy": [
+          2.688821496097697,
+          1,
+          9
+        ],
+        "mixed": [
+          2.22477840071522,
+          1,
+          32
+        ],
+        "HH": [
+          2.393215822219568,
+          23,
+          32
+        ]
+      },
+      "target_S_C_A": 1.8633598509354865,
+      "geometry_status": "unoptimized orientation sensitivity; only run if clash penalty acceptable; distances here are global indices",
+      "rotation_from_primary_degrees": 60
+    }
+  ],
+  "caveats": [
+    "First addition is sigma-adduct/quinolate addition endpoint and keeps the original ring C-H; do not identify as final 5-S/2-S-cysteinyl dopamine catechol.",
+    "Proton transfer/aromatization, thiol versus thiolate equilibria, and water-assisted channels are separate elementary steps. A matched endpoint/proton inventory is needed before subsequent proton-transfer TS search.",
+    "No solvent, entropy, standard state, or ensemble included in these geometries. Thiolate fraction matters. A gas optimization can collapse zwitterionic states.",
+    "Archived surrogate TS proof does not transfer to actual cysteine; verify Hessian and connected endpoints. Cys orientation is clash-screened, not optimized in complex.",
+    "C5 and C2 starting complexes should be evaluated against a common separated reference if comparing regioselectivity, not solely a local barrier from differently stabilized encounter complexes."
+  ],
+  "separated_reference": [
+    {
+      "file": "separated-DAQ_cat.xyz",
+      "sha256": "a8d2f440e02611e6777bfda5abde0778ce4244e92a8eafcd7001efedeb171bb7",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/structures/DAQ_cat/xtb.xyz",
+      "charge": 1,
+      "multiplicity": 1,
+      "natoms": 21
+    },
+    {
+      "file": "separated-Cys_thiolate.xyz",
+      "sha256": "facab79b367e0033818198ab9901a83f578fdb28cc37e9f59f352f0ba6524bda",
+      "natoms": 13,
+      "charge": -1,
+      "multiplicity": 1,
+      "optimization_status": 0,
+      "source": "isolated primary graft conformer, relaxed MMFF94s with fixed chemical topology"
+    }
+  ],
+  "aromatized_candidate_endpoints": [
+    {
+      "file": "C5-aromatized-phenolate.xyz",
+      "sha256": "bb1a60e4edae69fba90610541d66c591542e1edc41bd337bd8fbf010daf8c509",
+      "natoms": 34,
+      "route": "C5",
+      "role": "phenolate",
+      "charge": 0,
+      "multiplicity": 1,
+      "chemistry": "[NH3+]CCc1cc([O-])c(O)c(SC[C@H]([NH3+])C(=O)[O-])c1",
+      "optimization_status": 0,
+      "transferred_ring_H_index_0based": 24,
+      "destination_O_index_0based": 12,
+      "second_transferred_NH_H_index_0based": null,
+      "source": "product-stage hypothesis from primary grafted first-addition candidate, same atom inventory; change chemical topology explicitly, MMFF94s optimize; aromatic endpoint not proven to follow the first addition"
+    },
+    {
+      "file": "C5-aromatized-catechol-internal-proton.xyz",
+      "sha256": "f6af2772bf647697b9c72971682e25dc8e2e1f18cc0d4f5764f199751f03f13c",
+      "natoms": 34,
+      "route": "C5",
+      "role": "catechol-internal-proton",
+      "charge": 0,
+      "multiplicity": 1,
+      "chemistry": "N[C@@H](CSc1cc(CC[NH3+])cc(O)c1O)C(=O)[O-]",
+      "optimization_status": 0,
+      "transferred_ring_H_index_0based": 24,
+      "destination_O_index_0based": 12,
+      "second_transferred_NH_H_index_0based": 18,
+      "source": "product-stage hypothesis from primary grafted first-addition candidate, same atom inventory; change chemical topology explicitly, MMFF94s optimize; aromatic endpoint not proven to follow the first addition"
+    },
+    {
+      "file": "C2-aromatized-phenolate.xyz",
+      "sha256": "63b26d148c7513b1a96b6ae020dd641d39e89f6ffcbcbce49f677eb3b5f432f0",
+      "natoms": 34,
+      "route": "C2",
+      "role": "phenolate",
+      "charge": 0,
+      "multiplicity": 1,
+      "chemistry": "[NH3+]CCc1ccc([O-])c(O)c1SC[C@H]([NH3+])C(=O)[O-]",
+      "optimization_status": 0,
+      "transferred_ring_H_index_0based": 33,
+      "destination_O_index_0based": 10,
+      "second_transferred_NH_H_index_0based": null,
+      "source": "product-stage hypothesis from primary grafted first-addition candidate, same atom inventory; change chemical topology explicitly, MMFF94s optimize; aromatic endpoint not proven to follow the first addition"
+    },
+    {
+      "file": "C2-aromatized-catechol-internal-proton.xyz",
+      "sha256": "f2d2e1ebbe77f1e65ff569b66ba0bd98c68ce391c21e2e750e9f314ef745436b",
+      "natoms": 34,
+      "route": "C2",
+      "role": "catechol-internal-proton",
+      "charge": 0,
+      "multiplicity": 1,
+      "chemistry": "N[C@@H](CSc1c(CC[NH3+])ccc(O)c1O)C(=O)[O-]",
+      "optimization_status": 0,
+      "transferred_ring_H_index_0based": 33,
+      "destination_O_index_0based": 10,
+      "second_transferred_NH_H_index_0based": 18,
+      "source": "product-stage hypothesis from primary grafted first-addition candidate, same atom inventory; change chemical topology explicitly, MMFF94s optimize; aromatic endpoint not proven to follow the first addition"
+    }
+  ]
+}

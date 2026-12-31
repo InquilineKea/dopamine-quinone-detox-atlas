@@ -364,3 +364,8 @@ Typical GPU cost: 20–75 min per 20–30-atom species for optimisation plus ana
 | `notebook/` | Notebook source, data and compiled HTML |
 | `logs/` | Scheduler and GPU worker logs |
 | `calc/gpu_queue_deferred.txt` | 79 GPU optimisation jobs that were queued but not run |
+
+
+### Actual cysteine C5/C2 capture (Vitrify + DFT)
+
+[Interactive comparison and exact input/results bundle](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/). Gas-phase matched-coordinate calculations, one-imaginary-mode candidate saddles, sparse IRC, and six DFT reference points. Not a solution kinetics result.
