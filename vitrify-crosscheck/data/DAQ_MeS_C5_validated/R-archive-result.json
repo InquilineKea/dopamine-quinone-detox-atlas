@@ -1,0 +1,28 @@
+{
+ "name": "S5_m",
+ "kind": "min",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 1,
+ "solvent": "SMD water",
+ "status": "ok",
+ "converged": true,
+ "E": -952.9277249485805,
+ "n_imag": 0,
+ "freqs_low": [
+  57.5,
+  77.7,
+  103.5,
+  135.2,
+  140.7,
+  158.4
+ ],
+ "G_tot": -952.7549632686028,
+ "H_tot": -952.7002096837498,
+ "ZPE": 0.21283577456249114,
+ "G_corr": 0.17276167997772518,
+ "wall_opt_s": 1443,
+ "wall_hess_s": 1620,
+ "natoms": 26
+}

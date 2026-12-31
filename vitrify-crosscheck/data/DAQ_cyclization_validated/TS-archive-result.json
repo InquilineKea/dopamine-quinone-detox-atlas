@@ -1,0 +1,28 @@
+{
+ "name": "R8_TS",
+ "kind": "ts",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 1,
+ "solvent": "SMD water",
+ "status": "ok",
+ "converged": true,
+ "E": -514.5184263752228,
+ "n_imag": 1,
+ "freqs_low": [
+  -263.3,
+  63.8,
+  98.1,
+  153.2,
+  186.6,
+  296.2
+ ],
+ "G_tot": -514.3927657607784,
+ "H_tot": -514.3481870417111,
+ "ZPE": 0.1602521232043471,
+ "G_corr": 0.12566061444442767,
+ "wall_opt_s": 902,
+ "wall_hess_s": 403,
+ "natoms": 20
+}

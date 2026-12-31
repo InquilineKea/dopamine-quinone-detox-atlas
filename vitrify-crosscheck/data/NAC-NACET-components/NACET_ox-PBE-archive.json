@@ -1,0 +1,17 @@
+{
+  "key": "NACET_ox",
+  "model": "PySCF 2.14.0 PBE/6-31+G DF-J/def2-universal-jfit ddCOSMO water solvent Lebedev7 lmax3, XC grid 0, on accepted GFN2-xTB/ALPB water geometries",
+  "energy_Eh": -1464.8421452866473,
+  "converged": true,
+  "S2": 0,
+  "charge": 0,
+  "multiplicity": 1,
+  "threads": 3,
+  "configured_ram_MB": 1000,
+  "scf_restart": "last adduct density; oxidized point first five cycles level shifted; final unconstrained",
+  "grid_points": 36632,
+  "geometry_sha256": "e228a87df3d9c79d88814bf0da8764a1720d0649c3f932d7bb5f687b4b8c6c55",
+  "wall_s": 167.90695303600006,
+  "peak_rss_MiB": 747.39453125,
+  "accepted": true
+}

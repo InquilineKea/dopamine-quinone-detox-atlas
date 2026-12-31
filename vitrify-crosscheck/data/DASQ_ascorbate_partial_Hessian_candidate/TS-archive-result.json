@@ -1,0 +1,53 @@
+{
+ "name": "HATAsc_TS",
+ "kind": "ts",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 2,
+ "solvent": "SMD water",
+ "status": "ok_nohess",
+ "converged": true,
+ "E": -1198.8462733704685,
+ "n_imag": null,
+ "natoms": 41,
+ "wall_opt_s": 7280,
+ "hessian": "not computed: analytic Hessian exceeds GPU memory",
+ "S2": 0.7573292744708482,
+ "spin_mulliken": {
+  "C4": 0.166,
+  "C5": -0.119,
+  "C6": 0.202,
+  "O9": 0.135,
+  "C28": -0.055,
+  "O29": 0.062,
+  "C30": 0.313,
+  "O31": 0.104,
+  "O33": 0.089
+ },
+ "partial_hessian": {
+  "atoms": [
+   40,
+   31,
+   9
+  ],
+  "transferring_H": 40,
+  "d_H_heavy": [
+   1.097,
+   1.317
+  ],
+  "block_freqs_cm": [
+   -795.1,
+   292.2,
+   309.3,
+   361.8,
+   709.9,
+   904.2,
+   972.0,
+   1176.8,
+   1554.1
+  ],
+  "n_neg_block": 1
+ },
+ "wall_phess_s": 4155
+}

@@ -1,0 +1,29 @@
+{
+ "name": "HATCA_P",
+ "kind": "min",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 2,
+ "solvent": "SMD water",
+ "status": "ok_nohess",
+ "converged": true,
+ "E": -1162.7614961953377,
+ "n_imag": null,
+ "natoms": 42,
+ "wall_opt_s": 7156,
+ "hessian": "not computed: analytic Hessian exceeds GPU memory",
+ "S2": 0.7922639424364348,
+ "spin_mulliken": {
+  "C23": -0.074,
+  "C25": 0.421,
+  "C26": -0.311,
+  "C27": 0.497,
+  "C28": -0.136,
+  "C29": 0.154,
+  "O31": 0.236,
+  "C32": 0.347,
+  "O33": 0.061,
+  "C34": -0.285
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "HATAsc_R",
+ "kind": "min",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 2,
+ "solvent": "SMD water",
+ "status": "ok_nohess",
+ "converged": true,
+ "E": -1198.8515515931952,
+ "n_imag": null,
+ "natoms": 41,
+ "wall_opt_s": 6674,
+ "hessian": "not computed: analytic Hessian exceeds GPU memory",
+ "S2": 0.7696577017386517,
+ "spin_mulliken": {
+  "C3": -0.06,
+  "C4": 0.412,
+  "C5": -0.276,
+  "C6": 0.411,
+  "O7": 0.08,
+  "O9": 0.258,
+  "C10": 0.114
+ }
+}

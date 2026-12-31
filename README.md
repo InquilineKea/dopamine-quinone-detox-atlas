@@ -13,6 +13,8 @@ not reproduced.
 
 **Later follow-up (December 30; separately authored AI-assisted planning, no new calculations):** [Elementary reaction paths and DFT reuse](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html). Includes missing-path inventory, a workload sensitivity calculator, and validation/reuse criteria; not part of the original Devin hackathon results.
 
+**New actual fixed-coordinate crosscheck (December 31):** [Vitrify gas vs archived aqueous paths and NAC/NACET endpoints](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/vitrify-crosscheck/). Reports seven geometry series and eight component energies, including adverse sign disagreements, exact coordinates and provenance; not a new kinetic or saddle study.
+
 ## Prioritized next campaigns — December 30, 2026 (follow-up plan)
 
 This dated follow-up is an AI-assisted research plan, not original hackathon results and not a claim of novelty. Review the newest archived artifacts before running anything. No new calculations were submitted. [Standalone interactive TS reuse and validation plan](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/transition-state-reuse-plan.html) · [Extended computation roadmap](https://thealexkchen.github.io/dopamine-quinone-computation-roadmap.html#elementary-ts-priorities) · [Cross-project audit](https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/CROSS_PROJECT.md).

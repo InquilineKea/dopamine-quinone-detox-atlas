@@ -1,0 +1,28 @@
+{
+ "name": "R8_p",
+ "kind": "min",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 1,
+ "solvent": "SMD water",
+ "status": "ok",
+ "converged": true,
+ "E": -514.5312354043508,
+ "n_imag": 0,
+ "freqs_low": [
+  45.8,
+  61.5,
+  83.2,
+  148.6,
+  197.3,
+  228.8
+ ],
+ "G_tot": -514.4082980664344,
+ "H_tot": -514.3601630240539,
+ "ZPE": 0.1597608133865447,
+ "G_corr": 0.12293733791636896,
+ "wall_opt_s": 824,
+ "wall_hess_s": 617,
+ "natoms": 20
+}

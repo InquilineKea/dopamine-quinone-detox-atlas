@@ -1,0 +1,28 @@
+{
+ "name": "MeN6_P",
+ "kind": "min",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 1,
+ "mult": 1,
+ "solvent": "SMD water",
+ "status": "ok",
+ "converged": true,
+ "E": -610.710877190973,
+ "n_imag": 0,
+ "freqs_low": [
+  54.8,
+  76.3,
+  84.1,
+  96.5,
+  128.3,
+  182.4
+ ],
+ "G_tot": -610.5040706894273,
+ "H_tot": -610.4503547939481,
+ "ZPE": 0.24651730575414155,
+ "G_corr": 0.20680650154565683,
+ "wall_opt_s": 795,
+ "wall_hess_s": 778,
+ "natoms": 28
+}

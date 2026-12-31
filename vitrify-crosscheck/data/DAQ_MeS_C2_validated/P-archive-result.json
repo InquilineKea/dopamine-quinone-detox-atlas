@@ -1,0 +1,28 @@
+{
+ "name": "S2_p",
+ "kind": "min",
+ "xc": "pbe0-d3bj",
+ "basis": "def2-svpd",
+ "charge": 0,
+ "mult": 1,
+ "solvent": "SMD water",
+ "status": "ok",
+ "converged": true,
+ "E": -952.9382936598194,
+ "n_imag": 0,
+ "freqs_low": [
+  36.4,
+  76.9,
+  90.7,
+  104.7,
+  160.0,
+  163.0
+ ],
+ "G_tot": -952.7648512143213,
+ "H_tot": -952.7103949349714,
+ "ZPE": 0.21356725606558538,
+ "G_corr": 0.1734424454980399,
+ "wall_opt_s": 2129,
+ "wall_hess_s": 1973,
+ "natoms": 26
+}

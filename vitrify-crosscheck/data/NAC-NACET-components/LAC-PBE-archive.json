@@ -1,0 +1,16 @@
+{
+  "key": "LAC",
+  "model": "PySCF 2.14.0 PBE/6-31+G DF-J/def2-universal-jfit ddCOSMO water solvent Lebedev7 lmax3, XC grid 0, on accepted GFN2-xTB/ALPB water geometries",
+  "energy_Eh": -514.8683199997105,
+  "converged": true,
+  "S2": 0,
+  "charge": 0,
+  "multiplicity": 1,
+  "threads": 1,
+  "configured_ram_MB": 650,
+  "grid_points": 17504,
+  "geometry_sha256": "14ca721fd5cd5cfcfdeec8c69c86f06ebd1c698661f9d37cdad720589d09d886",
+  "wall_s": 46.09570395,
+  "peak_rss_MiB": 410.05078125,
+  "accepted": true
+}
