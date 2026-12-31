@@ -1,0 +1,125 @@
+{
+  "commit": "c9bcbed44c9291a5a17b744283ba145557f1f0fc",
+  "adduct_fate": {
+    "GFN2-xTB": {
+      "states": {
+        "NAC": {
+          "file": "adduct-fate/GFN2-xTB/NAC.1.xyz",
+          "sha256": "23ab4bd8e92509d3b5855b69a15eeaa69c7685ae5d9484818a7bb2c6f74b4c11",
+          "natoms": 18,
+          "formula": {
+            "C": 5,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 8
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "xTB_energy_eV": -912.1131603141569,
+          "archived_authentic_start": false,
+          "PBE_Eh": -873.4106934714433
+        },
+        "AC": {
+          "file": "adduct-fate/GFN2-xTB/AC.0.xyz",
+          "sha256": "e2596a69e1523cfcc1a2f3fa2775ced565989fda5b7664b284421c6cf2c354d5",
+          "natoms": 18,
+          "formula": {
+            "O": 2,
+            "C": 8,
+            "N": 1,
+            "H": 7
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "xTB_energy_eV": -863.5228884382678,
+          "archived_authentic_start": false,
+          "PBE_Eh": -513.6694061773617
+        },
+        "NAC_red": {
+          "file": "adduct-fate/GFN2-xTB/NAC_red.2.xyz",
+          "sha256": "20759d31c908193f77c57e92fe76e34fca8ff7f8b3435b6b9872a6a173566672",
+          "natoms": 36,
+          "formula": {
+            "C": 13,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 15
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "xTB_energy_eV": -1777.2854332493591,
+          "archived_authentic_start": false,
+          "PBE_Eh": -1387.0942072555567
+        },
+        "NACET": {
+          "file": "adduct-fate/GFN2-xTB/NACET.1.xyz",
+          "sha256": "efb6697be04a19a2aa5025e22c73a6d3878938a698a7bda6b04b5db85e7f1451",
+          "natoms": 25,
+          "formula": {
+            "C": 7,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 13
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "xTB_energy_eV": -1089.0922046105748,
+          "archived_authentic_start": false,
+          "PBE_Eh": -952.3667628756697
+        },
+        "NACET_red": {
+          "file": "adduct-fate/GFN2-xTB/NACET_red.0.xyz",
+          "sha256": "5a8fc24e21ca1b96d37e9cbe5b0406f2ec316dd9df88017238ababebddc7a7f8",
+          "natoms": 43,
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 20
+          },
+          "charge": 0,
+          "multiplicity": 1,
+          "xTB_energy_eV": -1954.195217287638,
+          "archived_authentic_start": false,
+          "PBE_Eh": -1466.039933173347
+        },
+        "NACET_Sminus": {
+          "file": "adduct-fate/GFN2-xTB/NACET_Sminus.1.xyz",
+          "sha256": "03c538e8953d6bf8155b837e8aa201d08ebefd0d45bd7836468188bdb41aad91",
+          "natoms": 24,
+          "formula": {
+            "C": 7,
+            "O": 3,
+            "N": 1,
+            "S": 1,
+            "H": 12
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "xTB_energy_eV": -1083.6930032088958,
+          "archived_authentic_start": false
+        },
+        "NACET_red_O6": {
+          "file": "adduct-fate/GFN2-xTB/NACET_red_O6.2.xyz",
+          "sha256": "7bc20af271763d6dddebcc1ecb5b94fae0848e7af5173813511bd4d7de050f84",
+          "natoms": 42,
+          "formula": {
+            "C": 15,
+            "O": 5,
+            "N": 2,
+            "S": 1,
+            "H": 19
+          },
+          "charge": -1,
+          "multiplicity": 1,
+          "xTB_energy_eV": -1948.5637106830777,
+          "archived_authentic_start": false
+        }
+      }
+    }
+  }
+}

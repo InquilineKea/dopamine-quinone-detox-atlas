@@ -1,0 +1,578 @@
+{
+  "title": "Matched N-acetyl-L-cysteine thiolate C5 vs C2 first-addition DAQ seeds",
+  "inputs_only": true,
+  "formula": "C13H17N2O5S-",
+  "charge": -1,
+  "multiplicity": 1,
+  "electron_count": 166,
+  "microstate": "DAQ protonated primary amine +1; N-acetyl-L-cysteine with neutral amide, deprotonated carboxylate and thiolate (net -2); total complex -1, singlet. This contrasts physiological cysteine thiolate (NH3+ at α carbon), with an amide rather than a second ammonium. Thiolate subset of carboxylate-SH dominant species; no protonation/solution equilibrium computed.",
+  "nac_smiles": "CC(=O)N[C@@H](C[S-])C(=O)[O-]",
+  "geometry_preparation": "RDKit ETKDGv3 seed 20261231; isolated ionic fixed-topology MMFF94s conformer, same best clash-screened conformer for both C5/C2 routes. Graft NAC beta-carbon and sulfur anchor onto archived MeS C/S coordinates; exact DAQ archived coordinates canonicalized, all NAC heavy atoms and explicit hydrogens retained. Orient same NAC conformer independently by 15-degree torsion sweep over all R/TS/P in each route. This creates unvalidated seeds only, not TS evidence. Original Cys actual path used for sensitivity if geometrically acceptable.",
+  "atom_indices_0based": {
+    "NAC_Cbeta": 0,
+    "S": 1,
+    "DAQ_C5": 2,
+    "DAQ_C2": 8,
+    "DAQ_N_ammonium": 7,
+    "DAQ_O_C3": 10,
+    "DAQ_O_C4": 12,
+    "NAC_N_amide": 13,
+    "NAC_Calpha": 14,
+    "NAC_carboxyl_C": 15,
+    "NAC_O_carbonyl": 16,
+    "NAC_O_carboxylate": 17,
+    "NAC_acetyl_C": 18,
+    "NAC_acetyl_O": 19,
+    "NAC_acetyl_CH3": 20,
+    "NAC_H_indices": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "DAQ_H_attached_C5": 28,
+    "DAQ_H_attached_C2": 37
+  },
+  "source_repo": "InquilineKea/dopamine-quinone-detox-atlas",
+  "source_commit": "c12b49c46268057fd10ec2f447d83e3194a6e958",
+  "source_canonicalization": {
+    "C5": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "C2": [
+      0,
+      1,
+      8,
+      7,
+      3,
+      4,
+      5,
+      6,
+      2,
+      11,
+      12,
+      9,
+      10,
+      13,
+      14,
+      15,
+      25,
+      24,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      16
+    ]
+  },
+  "rows": [
+    {
+      "file": "C5-R.xyz",
+      "sha256": "beb0e926ac1d1f886d48ef00fd2a44ed0860378be1abc7ffc84c7d5cc33d6b1d",
+      "natoms": 38,
+      "route": "C5",
+      "role": "R",
+      "variant": "archived-MeS-primary",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_m/opt.xyz",
+      "source_sha256": "6afce5393e6da3e86753eae0033c8e2caba28180c98f224dbf7ec21a90fbd5b7",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 120,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.538422210665264,
+          6,
+          11
+        ],
+        "mixed": [
+          1.8872998066632694,
+          13,
+          12
+        ],
+        "HH": [
+          2.4414802901857846,
+          15,
+          16
+        ]
+      },
+      "target_S_C_A": 2.9826958969435773,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C5-TS.xyz",
+      "sha256": "5c3efa4c8542f4e599f37593e9a22660a1c0cace71d02d8b4748c8adaec19354",
+      "natoms": 38,
+      "route": "C5",
+      "role": "TS",
+      "variant": "archived-MeS-primary",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_TS/opt.xyz",
+      "source_sha256": "53bead8c8c2f14c71a005f443eb3677afd8de4e5904b0eac69ea3824c62bd8e8",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 120,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.3702644338151493,
+          6,
+          11
+        ],
+        "mixed": [
+          1.7390467945126935,
+          13,
+          12
+        ],
+        "HH": [
+          2.001087806363199,
+          15,
+          16
+        ]
+      },
+      "target_S_C_A": 2.336953313759952,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C5-P.xyz",
+      "sha256": "df9decd7d26440710acb521b435bb9262721f3015980f526bc87476601959b95",
+      "natoms": 38,
+      "route": "C5",
+      "role": "P",
+      "variant": "archived-MeS-primary",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S5_p/opt.xyz",
+      "source_sha256": "0da1caa7947bf8123d1cc798c9b3ca64a7f6b117fd1695e15b79562c5884a3b1",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 120,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.6543809072911047,
+          6,
+          11
+        ],
+        "mixed": [
+          1.9615522777857985,
+          10,
+          10
+        ],
+        "HH": [
+          2.532002408693798,
+          15,
+          16
+        ]
+      },
+      "target_S_C_A": 1.8604401941080444,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C2-R.xyz",
+      "sha256": "910ded1ac1a2953c03b65d827d1aaf453273c9118a46d226a829d9f26144a917",
+      "natoms": 38,
+      "route": "C2",
+      "role": "R",
+      "variant": "archived-MeS-primary",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_m/opt.xyz",
+      "source_sha256": "f0b1640431d63f363909faf0a581aae62d336958b304c6aa2b6aa51546f5f405",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.4924991264520955,
+          6,
+          9
+        ],
+        "mixed": [
+          2.356485523545897,
+          6,
+          24
+        ],
+        "HH": [
+          2.1403169567580167,
+          15,
+          24
+        ]
+      },
+      "target_S_C_A": 2.789802985849563,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C2-TS.xyz",
+      "sha256": "c65e5ab9c794d2f1a7189d929ca3630cbb081286d345c1138aac706c1924be07",
+      "natoms": 38,
+      "route": "C2",
+      "role": "TS",
+      "variant": "archived-MeS-primary",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_TS/opt.xyz",
+      "source_sha256": "830cdafb274da130c4b54e8a8e4fdccce2aa526e3bb5bd13b500ab62181c0ee8",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.4795190561133964,
+          6,
+          9
+        ],
+        "mixed": [
+          2.277038290354271,
+          6,
+          24
+        ],
+        "HH": [
+          2.0966279827170657,
+          15,
+          21
+        ]
+      },
+      "target_S_C_A": 2.3685601821525024,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C2-P.xyz",
+      "sha256": "115a819f877fe210584e83bb6f25b99e880d59df435f8ccdd12776608e5bdca7",
+      "natoms": 38,
+      "route": "C2",
+      "role": "P",
+      "variant": "archived-MeS-primary",
+      "source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/calc/gpu_opt/pbe0-d3bj_def2-svpd/S2_p/opt.xyz",
+      "source_sha256": "dbd31b7d94039bc09d036711be2f3f25148d0db8affbd6090ddcc65d89b070b3",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.688821496097697,
+          6,
+          9
+        ],
+        "mixed": [
+          2.1681785896438606,
+          13,
+          7
+        ],
+        "HH": [
+          1.4597366140928758,
+          13,
+          24
+        ]
+      },
+      "target_S_C_A": 1.8633598509354865,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C5-R-Cys-path-alt.xyz",
+      "sha256": "a43446a9653e791f8dbfbcdf3abfeb7ad9c96072d166daf86a91e58a0db09745",
+      "natoms": 38,
+      "route": "C5",
+      "role": "R",
+      "variant": "actual-Cys-path-sensitivity",
+      "source": "round3 published actual cysteine C5 computed R coords at https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/data/C5-computed-R.xyz",
+      "source_sha256": "588fc7a1d744562330ba5f6078511dd00f34ae99e1f153747aa3b5d307f5a344",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.8453541634636625,
+          6,
+          11
+        ],
+        "mixed": [
+          2.0617875464564346,
+          13,
+          7
+        ],
+        "HH": [
+          1.7506192869838617,
+          13,
+          22
+        ]
+      },
+      "target_S_C_A": 2.9515680064525025,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C5-TS-Cys-path-alt.xyz",
+      "sha256": "6f243fdcb40196779e6ad51461adac2416aed23115b37eee12d5d69c1c37c5f9",
+      "natoms": 38,
+      "route": "C5",
+      "role": "TS",
+      "variant": "actual-Cys-path-sensitivity",
+      "source": "round3 published actual cysteine C5 computed TS coords at https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/data/C5-computed-TS.xyz",
+      "source_sha256": "f2da16a75fa7dd5decdc0f621db20cbe1478c1dc6bbc9038cde5e6039fd64d8c",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.699648064820672,
+          6,
+          11
+        ],
+        "mixed": [
+          2.1417074748938782,
+          13,
+          7
+        ],
+        "HH": [
+          1.428789986276568,
+          13,
+          24
+        ]
+      },
+      "target_S_C_A": 2.384559904586379,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C5-P-Cys-path-alt.xyz",
+      "sha256": "4f1bdc27cca95f689f908f1ad749b967efc6ab21af1182b691232dff8a301346",
+      "natoms": 38,
+      "route": "C5",
+      "role": "P",
+      "variant": "actual-Cys-path-sensitivity",
+      "source": "round3 published actual cysteine C5 computed P coords at https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/data/C5-computed-P.xyz",
+      "source_sha256": "3405aa75ba737c0b464801de03acbccd5b9a172f5858e134bf948ace1c57cb37",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 165,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.6657983082725893,
+          6,
+          3
+        ],
+        "mixed": [
+          2.400921822798485,
+          6,
+          16
+        ],
+        "HH": [
+          1.8945929285768521,
+          13,
+          24
+        ]
+      },
+      "target_S_C_A": 1.8815877755940593,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C2-R-Cys-path-alt.xyz",
+      "sha256": "bdf6679b9852212f97643ad3c451a0327c0a2c3ed6fcf7e1cbddcc0d3eb78f77",
+      "natoms": 38,
+      "route": "C2",
+      "role": "R",
+      "variant": "actual-Cys-path-sensitivity",
+      "source": "round3 published actual cysteine C2 computed R coords at https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/data/C2-computed-R.xyz",
+      "source_sha256": "59fe7984442f1aab9e6638f697bf9e07d049d1f6ce13f854bc0e9553813dfc96",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 150,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          3.145265195745026,
+          6,
+          7
+        ],
+        "mixed": [
+          2.1072435708650294,
+          6,
+          24
+        ],
+        "HH": [
+          2.3024704962789806,
+          13,
+          23
+        ]
+      },
+      "target_S_C_A": 3.339332658698591,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C2-TS-Cys-path-alt.xyz",
+      "sha256": "5af8c4850feb8172bf1c60f928b774dffc2632bade44e10f14b9e2cb6a836544",
+      "natoms": 38,
+      "route": "C2",
+      "role": "TS",
+      "variant": "actual-Cys-path-sensitivity",
+      "source": "round3 published actual cysteine C2 computed TS coords at https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/data/C2-computed-TS.xyz",
+      "source_sha256": "4af4997e213b9358b60213f2662a5703ddacb4592e3cbf167b4a09782b18401c",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 150,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.6982122821963066,
+          6,
+          9
+        ],
+        "mixed": [
+          1.9774479352592251,
+          13,
+          7
+        ],
+        "HH": [
+          1.5017589264734754,
+          13,
+          23
+        ]
+      },
+      "target_S_C_A": 2.0363479315473083,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    },
+    {
+      "file": "C2-P-Cys-path-alt.xyz",
+      "sha256": "236eb8bcefd2e69385c6e0eb09988227aa5c4d349cd267604e74992ef33c722e",
+      "natoms": 38,
+      "route": "C2",
+      "role": "P",
+      "variant": "actual-Cys-path-sensitivity",
+      "source": "round3 published actual cysteine C2 computed P coords at https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/data/C2-computed-P.xyz",
+      "source_sha256": "3a94587b921bba36f453ae08087af28a2b69325745f512933847179445afdfc9",
+      "charge": -1,
+      "multiplicity": 1,
+      "nac_conformer_id": 6,
+      "nac_MMFF94s_energy_kcal_mol": 118.87732030972255,
+      "phi_degrees": 150,
+      "cross_clash_penalty": 0.0,
+      "cross_fragment_min_dist_A_excluding_reacting_S_C": {
+        "heavy": [
+          2.69245722803613,
+          6,
+          9
+        ],
+        "mixed": [
+          1.8557638639958702,
+          13,
+          7
+        ],
+        "HH": [
+          1.4064987191508058,
+          13,
+          23
+        ]
+      },
+      "target_S_C_A": 1.9188059472184777,
+      "stereochemistry": "R L-NAC retained by signed tetrahedron",
+      "geometry_status": "unrelaxed generated seed"
+    }
+  ],
+  "caveats": [
+    "NAC is a formal dianion for reactive thiolate plus carboxylate, not within provider isolated ±1 charge range. Do not submit isolated NAC(-2); common fixed far-separated pair with total -1 is supplied instead, but may be physically ill-conditioned in gas/vacuum and not equal to true ionic dissociation energy. Vary separation and monitor forces/long-range interaction.",
+    "The first-adduct product retains the attacked C-H; not final 5-(S)-NAC-dopamine catechol. Later proton-transfer must conserve atom inventory, and a buffered proton donor is required for a fully neutral catechol. NAC neutral amide cannot supply a cysteine ammonium proton analog directly.",
+    "Do not compare total absolute energies with Cys complex because formula and charge differ. Compare internal barriers within an explicitly stated baseline; for solution cross-scavenger preference use matched pH, solvation, reference and thiolate population.",
+    "Unconstrained gas optimization may transfer DAQ H to S/O and alter microstates; validate endpoint bond changes, full Hessian and actual IRC. The archived MeS or Cys verified saddle is not proof of any NAC saddle.",
+    "Do not use these gas-phase models for clinical dosing or product ranking."
+  ],
+  "separated_pair_references": [
+    {
+      "file": "separated-pair-12A.xyz",
+      "sha256": "92648f5f4c63be98fec21bd31456320abe525f6eb86b6a0ec4d8981efda050d6",
+      "natoms": 38,
+      "charge": -1,
+      "multiplicity": 1,
+      "centroid_separation_A": 12,
+      "minimum_interfragment_A": 5.15810835314598,
+      "DAQ_source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/structures/DAQ_cat/xtb.xyz",
+      "DAQ_source_sha256": "a8d2f440e02611e6777bfda5abde0778ce4244e92a8eafcd7001efedeb171bb7",
+      "NAC_conformer_id": 6
+    },
+    {
+      "file": "separated-pair-20A.xyz",
+      "sha256": "70a2e6fb39ef973ca3d7c6063491ac4d0ff3eb25b7dee41da552ec4b163e53c1",
+      "natoms": 38,
+      "charge": -1,
+      "multiplicity": 1,
+      "centroid_separation_A": 20,
+      "minimum_interfragment_A": 13.0833680436685,
+      "DAQ_source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/structures/DAQ_cat/xtb.xyz",
+      "DAQ_source_sha256": "a8d2f440e02611e6777bfda5abde0778ce4244e92a8eafcd7001efedeb171bb7",
+      "NAC_conformer_id": 6
+    },
+    {
+      "file": "separated-pair-30A.xyz",
+      "sha256": "f704431792016766d1c772de9b5a8cfeed6ec019bbc41160ac865b63578f74bc",
+      "natoms": 38,
+      "charge": -1,
+      "multiplicity": 1,
+      "centroid_separation_A": 30,
+      "minimum_interfragment_A": 23.062633551812787,
+      "DAQ_source": "https://raw.githubusercontent.com/InquilineKea/dopamine-quinone-detox-atlas/c12b49c46268057fd10ec2f447d83e3194a6e958/structures/DAQ_cat/xtb.xyz",
+      "DAQ_source_sha256": "a8d2f440e02611e6777bfda5abde0778ce4244e92a8eafcd7001efedeb171bb7",
+      "NAC_conformer_id": 6
+    }
+  ]
+}

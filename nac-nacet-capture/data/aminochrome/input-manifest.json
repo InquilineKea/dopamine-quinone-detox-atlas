@@ -1,0 +1,9 @@
+{
+  "cases": [
+    "NAC_SH",
+    "NACET_SH",
+    "NACET_thiolate"
+  ],
+  "excluded_NAC_thiolate": "q=-2 outside supported request",
+  "note": "No explicit-water relay generated yet; stage S-C addition only, separate proton transfer path remains unresolved."
+}

@@ -369,3 +369,8 @@ Typical GPU cost: 20–75 min per 20–30-atom species for optimisation plus ana
 ### Actual cysteine C5/C2 capture (Vitrify + DFT)
 
 [Interactive comparison and exact input/results bundle](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/cysteine-regioselectivity/). Gas-phase matched-coordinate calculations, one-imaginary-mode candidate saddles, sparse IRC, and six DFT reference points. Not a solution kinetics result.
+
+
+### NAC/NACET capture: DAQ versus aminochrome
+
+[Actual NAC thiolate DAQ C5/C2 and AC NAC/NACET pathway results](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/nac-nacet-capture/), including experimental pH-dependent product distribution, matched ionic microstates, and explicit unsuccessful/mismatched candidate outcomes.
