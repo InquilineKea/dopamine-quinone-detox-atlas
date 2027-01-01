@@ -1,5 +1,7 @@
 # Dopamine Quinone Detoxification Atlas — Quinone Catchers
 
+**[Reaction-path archive: 22 additional IRC sets](https://inquilinekea.github.io/dopamine-quinone-detox-atlas/irc-archive/).** 1,550 archived geometries; rotatable 3D trajectories, evidence classes and Marcus four-point readiness.
+
 **Intercepting reactive dopamine metabolites without NQO1: a quantum-chemistry interim report**
 
 **Preliminary, AI-assisted work; not peer reviewed.** Every calculation, script
